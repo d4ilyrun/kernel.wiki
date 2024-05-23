@@ -1,4 +1,4 @@
-# Kernel
+# Documentation
 
 ## Technical Documentation
 
